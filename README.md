@@ -1,1 +1,1 @@
-# merge-strategies
+# Merge Strategies
